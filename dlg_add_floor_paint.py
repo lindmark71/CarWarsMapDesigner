@@ -66,7 +66,7 @@ class DlgAddFloorPaint(tk.Toplevel):
 
     def on_select_color(self, *args):
        """Gather the selected value from the dropdown and store it in the member variable"""
-       self.selected_color = self.color_dropdown.cget()
+       self.selected_color = self.color_dropdown.get()
 
     def on_closing(self):
         # You can add custom logic here before closing
