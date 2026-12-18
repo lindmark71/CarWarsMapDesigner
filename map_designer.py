@@ -30,7 +30,7 @@ class cwo_online_map_window():
     def __init__(self):
         """ Initial class, establish TKinter usage, labels, dropdowns and buttons"""
         #self.set_columns()
-        self.version: str = "07_08_2026"
+        self.version: str = "10_29_2026"
         self.root = tk.Tk()
         self.root.state('zoomed')
         self.root.title(f"Car Wars Online Map Designer: Version {self.version}") # Sets window title
@@ -588,7 +588,7 @@ class cwo_online_map_window():
         display_info += "\n"
         display_info += "As part of the Car Wars Online system, this will help design maps for use in online gaming.\n"
         display_info += "\n"
-        display_info += "Create a map, place obstacles, save and upload to the Car Wars Online Server for use.\n"
+        display_info += "Create a map, place rectangles, circles, polygons, starting positions and save and upload to the Car Wars Online Server for use.\n"
         display_info += "\n"
         display_info += "And always, remember to drive offensively.\n"
         messagebox.showinfo("How Does This Work?", display_info)
@@ -607,13 +607,14 @@ class cwo_online_map_window():
         display_info += "5) Add menu items to allow for zooming in and out of the image.\n"
         display_info += "6) Edit->Undo has been implemented, redrawing the map minus the most recent object written."
         display_info += "7) Stitching together object to allow for more complex creations.\n"
-        display_info += "8) Starting Spots for each contestant."
+        display_info += "8) Starting Spots for each contestant.\n"
+        display_info += "9) Create raised platoforms and ramps for jumping and changing levels."
         messagebox.showinfo("What's New", display_info)
 
     def menu_help_whats_next(self, *args):
         display_info: str = "What's Next with the Car Wars Online Map Designer:\n"
         display_info += "\n"
-        display_info += "Creating 3D objects, such as ramps, elevated platforms\n"
+        display_info += "What's on the horizon?\n"
         messagebox.showinfo("What's Next", display_info)
 
     def output_map(self, input_list: list):
